@@ -15,7 +15,7 @@ The plugins play `.chipsong` files (a few KB each) on the same emulated chips as
 app, live in your game. Because the music is generated as it plays, it can react to
 the game:
 
-- **Switch section** on the next bar line (calm → combat → boss).
+- **Switch section** when the current pattern ends (calm → combat → boss). A pattern can span more than one bar.
 - **Mute layers** (drop the drums when the player is hiding).
 - **Change tempo** (speed up when time runs out).
 - **Play-once jingles** (level clear, game over).

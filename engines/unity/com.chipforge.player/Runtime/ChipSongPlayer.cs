@@ -69,7 +69,7 @@ namespace ChipForge
 
         public void Stop() => _player?.Stop();
 
-        /// <summary>Switches section when the current pattern ends, on the bar line.</summary>
+        /// <summary>Switches section when the current pattern ends.</summary>
         public void QueueSection(int section) => _player?.QueueSection(section);
 
         /// <summary>0 pulse 1, 1 pulse 2, 2 triangle, 3 noise.</summary>

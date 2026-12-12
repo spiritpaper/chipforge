@@ -4,7 +4,7 @@
 //! - [`ChipSong`] is a resource holding a song; `.chipsong` files load as one, so they
 //!   can be assigned in the Inspector and are included in exported games.
 //! - [`ChipSongPlayer`] is a node that plays a song with adaptive controls: switch
-//!   section on the bar line, mute channels as layers, change tempo, play once.
+//!   section at the end of a pattern, mute channels as layers, change tempo, play once.
 
 // Clippy 1.99 flags the code `#[derive(GodotClass)]` generates for `base` fields, not
 // anything written here.
@@ -344,8 +344,7 @@ impl ChipSongPlayer {
         }
     }
 
-    /// Switches to `section` when the current pattern ends, so the change lands on the
-    /// bar line.
+    /// Switches to `section` when the current pattern ends.
     #[func]
     fn queue_section(&mut self, section: i32) {
         if let Some(chip) = self.chip.as_mut() {

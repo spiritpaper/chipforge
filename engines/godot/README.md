@@ -20,7 +20,7 @@ Add a **ChipSongPlayer** node, assign a `.chipsong` file to **Song**, tick **Aut
 @onready var music: ChipSongPlayer = $Music
 
 func enter_boss_room() -> void:
-    music.queue_section(2)         # switches on the next bar line
+    music.queue_section(2)         # switches when the current pattern ends
     music.tempo_scale = 1.2        # a little faster
 
 func player_hurt() -> void:

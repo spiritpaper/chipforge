@@ -711,8 +711,8 @@ impl Player {
         std::mem::take(&mut self.finished)
     }
 
-    /// Switches to order entry `order` when the current pattern ends, so music changes
-    /// section on a bar line instead of mid-phrase. Replaces any earlier request.
+    /// Switches to order entry `order` when the current pattern ends.
+    /// Replaces any earlier request.
     pub fn queue_order(&mut self, order: usize) {
         self.queued = Some(order.min(self.song.order.len() - 1));
     }

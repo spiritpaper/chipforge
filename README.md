@@ -37,7 +37,7 @@ for your games.
 - **Desktop app** for Linux, Windows and macOS: the same app offline in a native
   window, with native Save dialogs ([desktop/](desktop/README.md)).
 - **Game engines** play songs live from tiny `.chipsong` files, with adaptive music
-  (switch section on the bar line, mute layers, change tempo, play-once jingles):
+  (switch section when the current pattern ends, mute layers, change tempo, play-once jingles):
   a [Godot 4 plugin](engines/godot/README.md), a [Unity package](engines/unity/README.md)
   and a [C library](native/include/chipforge.h) for everything else. Songs also export
   as VGM (NES or Game Boy register logs for VGM players) and FamiTracker text.

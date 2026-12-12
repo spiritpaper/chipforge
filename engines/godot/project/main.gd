@@ -1,6 +1,6 @@
 # ChipForge demo: adaptive music with a ChipSongPlayer.
 #   Space    play / stop
-#   1 2      switch section on the next bar line (Overworld has two)
+#   1 2      switch section when the current pattern ends (Overworld has two)
 #   Q W E R  toggle the pulse 1, pulse 2, triangle and noise layers
 #   Up/Down  tempo
 #   J        play the victory jingle once
