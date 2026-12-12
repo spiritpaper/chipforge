@@ -17,7 +17,7 @@ source, works offline, and nothing you make is ever uploaded.
 - **Music that loops.** Start from a template, export OGG or WAV with loop points engines
   read. [Exporting](docs/guide/export.md)
 - **Music that reacts.** Godot and Unity plugins play songs live from tiny files: switch
-  sections on the bar line, mute layers, change tempo. [Game engines](docs/guide/game-engines.md)
+  sections at pattern boundaries, mute layers, change tempo. [Game engines](docs/guide/game-engines.md)
 - **Yours to ship.** Everything you make is royalty-free, commercial use included, no
   credit required. [FAQ](docs/guide/faq.md)
 

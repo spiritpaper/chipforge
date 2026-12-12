@@ -65,7 +65,7 @@ namespace ChipForge
         /// <summary>Times the song has looped since Play.</summary>
         public int Loops { get { lock (_gate) return (int)Native.chipforge_player_loops(Handle); } }
 
-        /// <summary>Switches to a section when the current pattern ends, on the bar line.</summary>
+        /// <summary>Switches to a section when the current pattern ends.</summary>
         public void QueueSection(int section)
         {
             lock (_gate) Native.chipforge_player_queue_order(Handle, (uint)Math.Max(0, section));

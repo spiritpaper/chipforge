@@ -28,7 +28,7 @@ public class Music : MonoBehaviour
 
     public void EnterBossRoom()
     {
-        music.QueueSection(2);          // switches on the next bar line
+        music.QueueSection(2);          // switches when the current pattern ends
         music.tempoScale = 1.2f;
     }
 

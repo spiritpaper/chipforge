@@ -56,7 +56,7 @@ uint32_t chipforge_player_order_count(const ChipforgePlayer *player);
 uint32_t chipforge_player_loops(const ChipforgePlayer *player);
 
 /* Adaptive music. */
-/* Switch to an order entry when the current pattern ends (on the bar line). */
+/* Switch to an order entry when the current pattern ends. */
 void chipforge_player_queue_order(ChipforgePlayer *player, uint32_t order);
 /* Silence or restore a channel (0..3): fade layers in and out. */
 void chipforge_player_set_muted(ChipforgePlayer *player, uint32_t channel, int32_t muted);

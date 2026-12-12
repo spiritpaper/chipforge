@@ -87,7 +87,7 @@ func run() -> void:
 	check("still in the first section", adaptive.get_section() == 0)
 	adaptive.queue_section(1)
 	await wait_seconds(2.0)
-	check("queued section plays from the next bar line", sections.size() > 0 and sections[0] == 1, sections)
+	check("queued section plays after the current pattern ends", sections.size() > 0 and sections[0] == 1, sections)
 
 	# Free everything like a game unloading its scene, then let the frees land.
 	for node in [player, jingle, adaptive]:
